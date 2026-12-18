@@ -1,2 +1,19 @@
-# debt-repayment-calculator
-Debt Repayment Calculator for Nepali Students &amp; Migrant Workers - Python + Streamlit | Shows real EMI, total interest, and warns if EMI > 50% of family income
+# Debt Repayment Calculator
+
+**By Manoj Chaudhary**
+
+## Problem
+Nepali families take education loans without understanding EMI, interest, and total repayment. Agents hide the real cost.
+
+## Solution
+A Streamlit web app where user enters Loan Amount, Interest Rate, Years, and Family Income. It shows EMI, Total Interest, and a warning if EMI > 50% of income.
+
+## Tech
+Python, Streamlit, Pandas, Matplotlib
+
+## Live Demo
+[Add your Streamlit link here]
+
+## How to Run
+pip install -r requirements.txt
+streamlit run app.py

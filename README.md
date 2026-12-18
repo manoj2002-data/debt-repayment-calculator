@@ -12,7 +12,7 @@ A Streamlit web app where user enters Loan Amount, Interest Rate, Years, and Fam
 Python, Streamlit, Pandas, Matplotlib
 
 ## Live Demo
-[Add your Streamlit link here]
+[https://debt-repayment-calculator-5vvoes2xw7dx5cozohs6wa.streamlit.app/]
 
 ## How to Run
 pip install -r requirements.txt
